@@ -18,7 +18,7 @@
 }
 
 @font-face {
-    font-family: Schola;
+    font-family: Gentium;
     src: url(./gentium-regular.woff);
 }
 
@@ -35,7 +35,7 @@
 }
 
 #sidebar {
-    font-family: Schola, serif;
+    font-family: Gentium, serif;
     font-size: 14pt;
     text-align: left;
     position: fixed;
@@ -51,13 +51,13 @@
 }
 
 .title {
-    font-family: Schola, STKaiti, serif;
+    font-family: Gentium, sans-serif;
     font-size: 25pt;
     text-align: left;
 }
 
 .info {
-    font-family: Schola, serif;
+    font-family: Gentium, serif;
     font-size: 12pt;
     margin: 10pt 0pt;
     color: gray;
@@ -112,9 +112,16 @@ h3 {
     margin-bottom: 8pt;
 }
 
+h4 {
+    text-align: left;
+    margin-top: 10pt;
+    margin-bottom:0pt;
+    font-style: italic;
+}
+
 p {
     margin-top: 4pt;
-    margin-bottom: 6pt;
+    margin-bottom: 4pt;
 }
 
 table {

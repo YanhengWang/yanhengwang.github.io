@@ -1,7 +1,7 @@
 ---
 layout: linear
 date: November 2019
-title: Remote Control Boat
+title: Boat with Remote Control
 ---
 
 ![](./1.jpg){:width="50%"}
