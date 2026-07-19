@@ -7,7 +7,7 @@ title: Research
 
 with Katrin Casel, Sándor Kisfaludi-Bak, Linda Kleist, Jeroen S.K. Lamme, Eunjin Oh
 
-ICALP 2026 &#124; [arXiv](https://arxiv.org/abs/2605.07882)
+ICALP 2026 &#124; [arXiv](https://arxiv.org/abs/2605.07882) &#124; [slides](./polygon-touring.pdf)
 
 #### Dynamic and Streaming Algorithms for Union Volume Estimation
 
