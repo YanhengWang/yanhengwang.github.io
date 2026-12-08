@@ -3,6 +3,12 @@ layout: linear
 title: Research
 ---
 
+#### Efficiently Listing Projected Trees, and Equivalence of Listing and Enumeration
+
+with Karl Bringmann and Nick Fischer
+
+FOCS 2026 &#124; [arXiv](https://arxiv.org/abs/2606.02183) &#124; [slides](./list-projected-trees.pdf)
+
 #### Touring a Sequence of Orthogonal Polygons
 
 with Katrin Casel, Sándor Kisfaludi-Bak, Linda Kleist, Jeroen S.K. Lamme, Eunjin Oh
@@ -23,7 +29,15 @@ SoCG 2025 &#124; [arXiv](https://arxiv.org/abs/2410.00996) &#124; [slides](./uni
 
 #### Exact Perfect Matchings
 
-master thesis supervised by Bernd Gärtner and Nicolas El Maalouly &#124; [PDF](./master-thesis.pdf)
+master thesis supervised by Bernd Gärtner and Nicolas El Maalouly
+
+[PDF](./master-thesis.pdf)
+
+#### Counting Perfect Matchings in Dense Graphs Is Hard
+
+with Nicolas El Maalouly
+
+[arXiv](https://arxiv.org/abs/2210.15014)
 
 #### A Perfect Sampler for Hypergraph Independent Sets
 
